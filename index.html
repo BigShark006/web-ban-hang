@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Khám phá quần áo nữ, giày dép và phụ kiện. Chọn nơi mua phù hợp trên Shopee hoặc TikTok Shop.">
+  <title>Góc Mua Sắm - Thời trang & phụ kiện</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">GÓC MUA SẮM</a>
+    <span class="tagline">Thời trang nữ · Phụ kiện · Giày dép</span>
+    <a class="admin-link" href="/admin.html">Quản trị</a>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">GỢI Ý MUA SẮM</p>
+      <h1>Tìm món đồ nàng yêu thích</h1>
+      <p>Sản phẩm được tổng hợp từ TikTok Shop và Shopee. Chọn sàn để xem thông tin và đặt mua.</p>
+    </section>
+
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Tìm váy, túi xách, giày..." aria-label="Tìm sản phẩm">
+      <select id="category" aria-label="Danh mục">
+        <option value="Tất cả">Tất cả danh mục</option>
+        <option>Quần áo</option><option>Túi xách</option><option>Giày dép</option><option>Phụ kiện</option><option>Khác</option>
+      </select>
+      <select id="sort" aria-label="Sắp xếp">
+        <option value="newest">Mới nhất</option>
+        <option value="price_asc">Giá thấp đến cao</option>
+        <option value="price_desc">Giá cao đến thấp</option>
+      </select>
+    </section>
+
+    <div class="section-heading">
+      <h2>Sản phẩm</h2><span id="result-count" class="muted"></span>
+    </div>
+    <section id="products" class="product-grid" aria-live="polite"></section>
+    <p id="empty" class="empty hidden">Chưa có sản phẩm phù hợp.</p>
+    <nav class="pagination" id="pagination"></nav>
+
+    <p class="disclosure">Lưu ý: Một số liên kết trên website là liên kết tiếp thị liên kết (Affiliate). Website có thể nhận hoa hồng khi bạn mua hàng qua các liên kết này, không làm tăng giá mua của bạn.</p>
+  </main>
+
+  <footer>© <span id="year"></span> Góc Mua Sắm</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

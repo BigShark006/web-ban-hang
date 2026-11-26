@@ -1,0 +1,9 @@
+{
+  "name": "fashion-affiliate-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple fashion affiliate store with admin dashboard",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
